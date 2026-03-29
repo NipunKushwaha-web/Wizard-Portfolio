@@ -8,6 +8,11 @@ A whimsical, immersive 3D portfolio website that brings the magic of storytellin
 
 **GitHub Repository:** [https://github.com/NipunKushwaha-web/Wizard-Portfolio](https://github.com/NipunKushwaha-web/Wizard-Portfolio)
 
+<img width="1920" height="970" alt="screencapture-localhost-3000-2026-03-29-16_34_14" src="https://github.com/user-attachments/assets/26c0dd44-4137-4d3a-a8ab-8ceb028bc14e" />
+<img width="1920" height="1480" alt="screencapture-localhost-3000-projects-2026-03-29-16_34_52" src="https://github.com/user-attachments/assets/5b305bd9-14e4-4576-b74e-bbff4f46785e" />
+<img width="1920" height="970" alt="screencapture-localhost-3000-contact-2026-03-29-16_35_18" src="https://github.com/user-attachments/assets/9c3f3eef-eec3-458a-b412-75a473f206c4" />
+<img width="1920" height="2490" alt="screencapture-localhost-3000-about-2026-03-29-16_44_37" src="https://github.com/user-attachments/assets/067dfe9e-898d-4d00-92cc-6a76913fd761" />
+
 ## Features
 
 - **3D Wizard Character** — A floating, animated wizard model rendered with React Three Fiber that greets visitors on the homepage
